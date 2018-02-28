@@ -22,10 +22,10 @@ Our most important goal its make each member of the team learn something new  .
 We divided the team to 3 small teams , each team takes a part from the project .
 * Programming Team : 
 The team that create the code of the car like (servo motor ,dc motor , UART) Codes.
-The team members :  (Omar Mustafa , Abdelrahman Bishr , Marina Gerges).
+The team members :  (Omar Mustafa , Abdelrahman Bishr , Emad Masri).
 * Application Team:
 The team that create android application to control the car.
-  The team members :(Hossam Mahmoud , Tasneem Tarek ,Nada Hamdy).
+  The team members :(Hossam Mahmoud , Tasneem Tarek ,Nada Hamdy,Marina Gerges).
 * Design Team : 
 The team that create design and implementation of the car.
 The design include simulation and mechanical system.
