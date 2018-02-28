@@ -11,14 +11,14 @@ Our most important goal is to make each member of the team learn something new, 
 * Learning various types of sensors (line trackers, ultrasonic, speed detector)
 * Learning ANDROID programming and how to create an application and connecting it to an AVR micro-controller.
 * Learning how to implement & design an AVR chip & other components on simulation tools.
-# Our Plan  : 
+# Our Plan: 
 * **Week 1** : Create GitHub accounts and get acquainted with.
 * **Week 2 & 3**: Start to learn AVR programming & apply the knowledge on some basic tasks .
 * **Week 4**: Start to build (Easy Driving) code and design.
 *  **Week 5 :** Start to build an Android application.
 *  **Week 6** :  Start implementing & assembling the car.
 *  **Week 7**: 
-# Way of Work : 
+# Way of Work: 
 We divided the team to 3 small teams , each team takes a part from the project.
 * Programming Team: 
 The team that is responsible for creating the code of the car like (servo motor ,dc motor , UART) Codes.
