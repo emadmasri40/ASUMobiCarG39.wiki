@@ -25,12 +25,12 @@ The team that create the code of the car like (servo motor ,dc motor , UART) Cod
 The team members :  (Omar Mustafa , Abdelrahman Bishr , Emad Masri).
 * Application Team:
 The team that create android application to control the car.
-  The team members :(Hossam Mahmoud , Tasneem Tarek ,Nada Hamdy,Marina Gerges).
+  The team members :(Hossam Mahmoud  ,Nada Hamdy,Marina Gerges).
 * Design Team : 
 The team that create design and implementation of the car.
 The design include simulation and mechanical system.
 The team will collect The tools and parts and connected together.
-The team members :(Emad Masri , Essam Gamil , Remon Refaat)
+The team members :( Essam Gamil ,Tasneem Tarek , Remon Refaat)
 
 **note : each member had work in every team but with different Contribution.**
 
