@@ -1,3 +1,2 @@
-                                           Welcome to ASUMobiCarG39 Wiki .
-***
+                                       _    Welcome to ASUMobiCarG39 Wiki ._
 
