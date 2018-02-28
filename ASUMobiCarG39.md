@@ -14,7 +14,7 @@ Our most important goal its make each member of the team learn something new  .
 # Our Plan  : 
 * **week 1** : create GitHUB accounts and learning about it .
 * **week 2 & 3**: start to learning programming of AVR with simple tasks .
-* **week 2 & 3**: start to to build (Easy Driving) code and design.
+* **week 4**: start to to build (Easy Driving) code and design.
 *  **week 5 :** start to build Android application.
 *  **week 6** :  start implement the car.
 *  **week 7**: 
