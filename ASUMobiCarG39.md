@@ -30,8 +30,8 @@ The team that create android application to control the car.
 The team that create design and implementation of the car.
 The design include simulation and mechanical system.
 The team will collect The tools and parts and connected together.
-The team members :(Emad Masri,Essam Gamil,Remon Refaat)
-
+The team members :(Emad Masri , Essam Gamil , Remon Refaat)
+**note : each member had work in every team but with different Contribution.**
 
   
    
